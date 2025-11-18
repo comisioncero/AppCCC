@@ -1,0 +1,7 @@
+{
+  "name": "Coherencia, Conciencia y Calma",
+  "description": "Una aplicación web responsiva que integra los principios de expansión de conciencia, coherencia cardíaca-cerebral y manifestación, basados en el informe de la CIA sobre el Proceso Gateway.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
